@@ -1,0 +1,54 @@
+:root {
+  --bg: #f4f6f8;
+  --panel: #ffffff;
+  --ink: #15212b;
+  --muted: #5b6b78;
+  --line: #e2e7ec;
+  --brand: #0e6e6e;
+  --brand-ink: #ffffff;
+  --brand-soft: #e3f2f1;
+  --radius: 14px;
+
+  /* A2UI basic-catalog theme tokens */
+  --a2ui-color-primary: var(--brand);
+  --a2ui-color-on-primary: var(--brand-ink);
+  --a2ui-color-surface: var(--panel);
+  --a2ui-color-on-surface: var(--ink);
+  --a2ui-color-background: var(--panel);
+  --a2ui-color-on-background: var(--ink);
+  --a2ui-color-border: var(--line);
+  --a2ui-color-input: #f8fafb;
+  --a2ui-color-on-input: var(--ink);
+  --a2ui-text-color-text: var(--ink);
+  --a2ui-text-caption-color: var(--muted);
+  --a2ui-border-radius: 12px;
+  --a2ui-textfield-border-radius: 10px;
+  --a2ui-textfield-color-border-focus: var(--brand);
+  --a2ui-spacing-xs: 4px;
+  --a2ui-spacing-s: 8px;
+  --a2ui-spacing-m: 12px;
+  --a2ui-spacing-l: 20px;
+  --a2ui-list-gap: 10px;
+  --a2ui-color-primary-hover: #0b5a5a;
+  --a2ui-color-secondary: #dfe7ea;
+  --a2ui-color-secondary-hover: #eef3f4;
+  --a2ui-color-on-secondary: var(--ink);
+  --a2ui-button-margin: 4px;
+  --a2ui-button-padding: 8px 16px;
+  --a2ui-button-font-weight: 600;
+  --a2ui-button-border-radius: 10px;
+  --a2ui-card-margin: 0;
+  --a2ui-card-padding: 14px;
+  --a2ui-card-box-shadow: none;
+  --a2ui-slider-margin: 8px 0;
+  --a2ui-image-border-radius: 10px;
+  --a2ui-image-small-feature-size: 168px;
+  color-scheme: light;
+
+  font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
